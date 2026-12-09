@@ -1,0 +1,5 @@
+* text=auto
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+*.slnx    text eol=crlf
+*.sln     text eol=crlf
